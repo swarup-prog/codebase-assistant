@@ -1,0 +1,15 @@
+{
+  "name": "ts-parser",
+  "version": "1.0.0",
+  "description": "Parser for ts files",
+  "license": "ISC",
+  "author": "Swarup",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "parse": "node index.js"
+  },
+  "dependencies": {
+    "ts-morph": "^27.0.2"
+  }
+}
